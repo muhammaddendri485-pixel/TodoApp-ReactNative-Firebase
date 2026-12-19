@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "TodoApp",
+    "slug": "todoapp-expo-firebase",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F7FB"
+    },
+    "android": {
+      "package": "com.todoapp.expo.firebase"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
